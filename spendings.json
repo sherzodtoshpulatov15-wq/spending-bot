@@ -1,0 +1,31 @@
+{
+  "2026-04": [
+    {
+      "id": 1,
+      "amount": 50000.0,
+      "category": "food",
+      "description": "lunch cafe",
+      "raw": "50000 lunch at cafe",
+      "date": "2026-04-26",
+      "time": "15:16"
+    },
+    {
+      "id": 2,
+      "amount": 80000.0,
+      "category": "transport",
+      "description": "taxi airport",
+      "raw": "taxi to airport 80000",
+      "date": "2026-04-26",
+      "time": "15:16"
+    },
+    {
+      "id": 3,
+      "amount": 50000.0,
+      "category": "entertainment",
+      "description": "netflix subscription",
+      "raw": "netflix subscription 50K",
+      "date": "2026-04-26",
+      "time": "15:16"
+    }
+  ]
+}
